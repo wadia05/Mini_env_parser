@@ -8,18 +8,14 @@
 #include <fcntl.h> // Open fags
 #include <stdlib.h> // exit
 #include "../Header/Helpers_FN.h"
+#include "../Header/Linkd_list.h"
 #include "../Helpers_FN/GET_NEXT_LINE_42/get_next_line_bonus.h"
+#include <stdbool.h>
 
 
-typedef struct s_data
-{
-	void			*Key;
-    void            *Value;
-	struct s_data	*next;
-}					t_data;
-
-void env_parse_stub(void);
+bool env_parse_line(char *RawData);
 t_data* LoudEnvFile(char *path);
+bool IgnoreLine(const char *RawData);
 
 
 #endif 

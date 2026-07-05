@@ -1,6 +1,7 @@
 #include "../Header/Env_parse.h"
 
-void env_parse_stub(void) {
-
-    
+bool env_parse_line(char *RawData) 
+{
+   (void) RawData;
+    return true;
 }

@@ -23,7 +23,8 @@ HELPLIB = $(HELPDIR)/libhelpers.a
 SRC     = \
 		main.c \
 		Logic/Loud_File.c \
-		Logic/Env_parse.c
+		Logic/Env_parse.c \
+		Logic/IgnoreLine.c
 
 OBJ     = $(SRC:.c=.o)
 

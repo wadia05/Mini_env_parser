@@ -20,15 +20,17 @@ SRC     = \
 		ft_strdup.c \
 		ft_strjoin.c \
 		ft_strlen.c	\
+		ft_strcmp.c	\
 		./GET_NEXT_LINE_42/get_next_line_bonus.c \
-		./GET_NEXT_LINE_42/get_next_line_utils_bonus.c
-		
+		./GET_NEXT_LINE_42/get_next_line_utils_bonus.c \
+		./Linkd_List_operartion/Linkd_list_oper.c
 
 OBJ     = $(SRC:.c=.o)
 
 # ----- Test unit: list each test source -> its own binary --- #
 TEST_SRC = \
-		Unit_Test/test_unit.c
+		Unit_Test/test_unit.c \
+		Unit_Test/test_linkd_list.c
 
 TEST_BIN = $(TEST_SRC:.c=)
 

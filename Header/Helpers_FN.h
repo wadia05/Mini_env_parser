@@ -1,5 +1,5 @@
-#ifndef HELPERS_FN
-#define HELPERS_FN
+#ifndef HELPERS_FN_H
+#define HELPERS_FN_H
 
 #include <unistd.h>
 #include <stdlib.h>
@@ -10,5 +10,6 @@
 char *ft_strjoin (char *str, char *Buffer);
 size_t ft_strlen(const char *str);
 char *ft_strdup(const char *str);
+int	ft_strncmp(const char *s1, const char *s2, size_t n);
 
 #endif
