@@ -21,6 +21,7 @@ SRC     = \
 		ft_strjoin.c \
 		ft_strlen.c	\
 		ft_strcmp.c	\
+		ft_split.c	\
 		./GET_NEXT_LINE_42/get_next_line_bonus.c \
 		./GET_NEXT_LINE_42/get_next_line_utils_bonus.c \
 		./Linkd_List_operartion/Linkd_list_oper.c

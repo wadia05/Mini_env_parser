@@ -29,10 +29,13 @@ t_data* LoudEnvFile(char *path)
     // }
     while ((env_raw = get_next_line(fd)) != NULL)
     {
-        if (IgnoreLine(env_raw) == false)
-            write (1, "ignore\n" ,7 );
-        else 
-            printf ("%s", env_raw);
+        if (IgnoreLine(env_raw) == true)
+        {
+            env_parse_line(env_raw);
+        }   
+            // write (1, "ignore\n" ,7 );
+        // else 
+            // printf ("%s", env_raw);
     }
 
     // if (readbyt < 0)

@@ -11,5 +11,6 @@ char *ft_strjoin (char *str, char *Buffer);
 size_t ft_strlen(const char *str);
 char *ft_strdup(const char *str);
 int	ft_strncmp(const char *s1, const char *s2, size_t n);
+char	**ft_split(const char *s, char c);
 
 #endif

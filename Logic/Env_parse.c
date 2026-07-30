@@ -2,6 +2,12 @@
 
 bool env_parse_line(char *RawData) 
 {
-   (void) RawData;
+    int i = -1;
+   char **splited_line = ft_split (RawData , '=');
+   while (splited_line[++i] != NULL)
+   {
+        printf("%s --->>\n", splited_line[i]);
+   }
+   
     return true;
 }
